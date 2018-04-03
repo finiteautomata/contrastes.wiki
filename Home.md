@@ -16,6 +16,7 @@ De aquí salen
 - `train/train_prov_users_dict.json`: palabra -> usuario -> cantidad 
 
 Acá también se hace la normalización en `dictionary`
+
 5. `contrastes.py`
 De acá llamo `load_dicts` que carga los diccionarios generados en el paso anterior, los hace merge, y los "guarda" en las tablas
 
